@@ -47,7 +47,7 @@ Başlık, alt başlık, koordinatlar ve tarih metni düzenlenebilir. Şehir ve �
 
 ## Abonelik ve filigran
 
-Dışa aktarılan posterler aboneliğe kadar filigran taşır; abonelik filigranı kaldırır ve tüm stilleri açar. Göz atmak, önizlemek, aralığı ayarlamak ve renk değiştirmek her zaman ücretsizdir — abonelik yalnızca dışa aktarmayı etkiler. Abonelik Microsoft Store üzerinden yönetilir; uygulama kendi hesabını veya şifresini saklamaz.
+Aboneliğe kadar poster önizlemesi karo desenli filigran taşır ve dosya dışa aktarma (1500/3000 px PNG ve vektör PDF) kilitlidir; abonelik filigranı kaldırır ve dışa aktarmayı açar. Şehir aramak, haritayı görmek, aralığı çerçevelemek, şablonları değiştirmek ve katmanları ayarlamak her zaman ücretsizdir — abonelik yalnızca önizleme filigranını ve dışa aktarmayı etkiler. Abonelik Microsoft Store üzerinden yönetilir; uygulama kendi hesabını veya şifresini saklamaz.
 
 ## Sık sorulan sorular
 

@@ -47,7 +47,7 @@ Titel, Untertitel, Koordinaten und Datumsangabe sind frei editierbar. Stadt- und
 
 ## Abonnement und Wasserzeichen
 
-Bis zum Abonnement tragen exportierte Poster ein Wasserzeichen. Das Abonnement entfernt es und schaltet alle Stile frei. Stöbern, Vorschau, Rahmen und Farben bleiben immer kostenlos — das Abonnement betrifft nur den Export. Es wird über den Microsoft Store verwaltet; die App speichert selbst keine Konten oder Passwörter.
+Bis zum Abonnement trägt die Poster-Vorschau ein gekacheltes Wasserzeichen und der Dateiexport (PNG in 1500/3000 px und Vektor-PDF) ist gesperrt; das Abonnement entfernt das Wasserzeichen und gibt den Export frei. Städtesuche, Kartenansicht, Rahmung des Bereichs, Vorlagenwechsel und Anpassung von Ebenen und Farben bleiben immer kostenlos — das Abonnement betrifft nur das Vorschau-Wasserzeichen und den Export. Es wird über den Microsoft Store verwaltet; die App speichert selbst keine Konten oder Passwörter.
 
 ## Häufige Fragen
 

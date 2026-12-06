@@ -47,7 +47,7 @@ Titre, sous-titre, coordonnées et date sont modifiables. Le nom de la ville et 
 
 ## Abonnement et filigrane
 
-Les affiches exportées portent un filigrane jusqu'à l'abonnement. Celui-ci le retire et débloque tous les styles. Explorer, prévisualiser, cadrer et recolorer restent toujours gratuits — l'abonnement ne concerne que l'export. Il est géré via le Microsoft Store ; l'application ne stocke aucun compte ni mot de passe.
+Jusqu'à l'abonnement, l'aperçu porte un filigrane en damier et l'export de fichiers (PNG 1500/3000 px et PDF vectoriel) reste verrouillé ; l'abonnement retire le filigrane et débloque l'export. La recherche de villes, la consultation de la carte, le cadrage, le changement de modèle et le réglage des calques restent gratuits — l'abonnement ne concerne que le filigrane de l'aperçu et l'export. Il est géré via le Microsoft Store ; l'application ne stocke aucun compte ni mot de passe.
 
 ## Questions fréquentes
 

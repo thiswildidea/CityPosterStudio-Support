@@ -47,7 +47,7 @@ Título, subtítulo, coordenadas e data são editáveis. O nome da cidade e do p
 
 ## Assinatura e marca d'água
 
-Os pôsteres exportados têm marca d'água até você assinar; a assinatura a remove e desbloqueia todos os estilos. Explorar, visualizar, enquadrar e recolorir continua sempre gratuito — a assinatura só afeta a exportação. Ela é gerenciada pela Microsoft Store; o aplicativo não armazena contas nem senhas próprias.
+Até você assinar, a prévia do pôster traz uma marca d'água em mosaico e a exportação de arquivos (PNG de 1500/3000 px e PDF vetorial) fica bloqueada; ao assinar, a marca desaparece e a exportação é liberada. Buscar cidades, ver o mapa, definir o alcance, trocar de modelo e ajustar camadas e cores continua sempre gratuito — a assinatura afeta apenas a marca d'água da prévia e a exportação. Ela é gerenciada pela Microsoft Store; o aplicativo não armazena contas nem senhas próprias.
 
 ## Perguntas frequentes
 

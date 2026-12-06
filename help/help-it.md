@@ -47,7 +47,7 @@ Titolo, sottotitolo, coordinate e data sono modificabili. Nome della città e de
 
 ## Abbonamento e filigrana
 
-I poster esportati portano una filigrana fino all'abbonamento, che la rimuove e sblocca tutti gli stili. Esplorare, anteprimare, inquadrare e ricolorare resta sempre gratuito — l'abbonamento riguarda solo l'esportazione. Viene gestito tramite Microsoft Store; l'app non memorizza account né password propri.
+Fino all'abbonamento l'anteprima porta una filigrana a quadretti e l'esportazione dei file (PNG 1500/3000 px e PDF vettoriale) resta bloccata; l'abbonamento rimuove la filigrana e sblocca l'esportazione. La ricerca di città, la visualizzazione della mappa, l'inquadratura, il cambio di template e la regolazione di livelli e colori restano gratuiti — l'abbonamento riguarda solo la filigrana dell'anteprima e l'esportazione. Viene gestito tramite Microsoft Store; l'app non memorizza account né password propri.
 
 ## Domande frequenti
 

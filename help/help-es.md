@@ -47,7 +47,7 @@ Título, subtítulo, coordenadas y fecha son editables. El nombre de la ciudad y
 
 ## Suscripción y marca de agua
 
-Los pósteres exportados llevan marca de agua hasta que te suscribes; al suscribirte desaparece y se desbloquean todos los estilos. Explorar, previsualizar, encuadrar y recolorar sigue siendo gratis siempre — la suscripción solo afecta a la exportación. Se gestiona a través de Microsoft Store; la app no guarda cuentas ni contraseñas propias.
+Hasta que te suscribes, la vista previa lleva una marca de agua en mosaico y la exportación de archivos (PNG de 1500/3000 px y PDF vectorial) queda bloqueada; al suscribirte la marca desaparece y se desbloquea la exportación. Buscar ciudades, ver el mapa, encuadrar el rango, cambiar de plantilla y ajustar capas y colores sigue siendo gratis — la suscripción solo afecta a la marca de agua de la vista previa y a la exportación. Se gestiona a través de Microsoft Store; la app no guarda cuentas ni contraseñas propias.
 
 ## Preguntas frecuentes
 

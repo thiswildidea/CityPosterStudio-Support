@@ -47,7 +47,7 @@ Název, podnázev, souřadnice a datum lze upravit. Název města a země pochá
 
 ## Předplatné a vodotisk
 
-Exportované plakáty mají vodotisk, dokud si nepořídíte předplatné; po předplatném zmizí a odemknou se všechny styly. Prohlížení, náhled, vyjímání rozsahu a úpravy barev zůstávají vždy zdarma — předplatné se týká jen exportu. Spravuje se přes Microsoft Store; aplikace sama neukládá žádné účty ani hesla.
+Dokud si nepořídíte předplatné, má náhled plakátu dlažkový vodotisk a export souborů (PNG 1500/3000 px a vektorové PDF) je uzamčen; předplatné vodotisk odstraní a export uvolní. Hledání měst, prohlížení mapy, vyjímání rozsahu, přepínání šablon a úprava vrstev zůstávají vždy zdarma — předplatné se týká jen vodotisku náhledu a exportu. Spravuje se přes Microsoft Store; aplikace sama neukládá žádné účty ani hesla.
 
 ## Časté otázky
 

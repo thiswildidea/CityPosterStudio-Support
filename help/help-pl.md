@@ -47,7 +47,7 @@ Tytuł, podtytuł, współrzędne i data są edytowalne. Nazwa miasta i kraju po
 
 ## Subskrypcja i znak wodny
 
-Eksportowane plakaty mają znak wodny do czasu wykupienia subskrypcji, która go usuwa i odblokowuje wszystkie style. Przeglądanie, podgląd, kadrowanie i przebarwianie pozostają zawsze bezpłatne — subskrypcja dotyczy tylko eksportu. Zarządza się nią przez Microsoft Store; aplikacja nie przechowuje własnych kont ani haseł.
+Do czasu wykupienia subskrypcji podgląd plakatu ma kaflowy znak wodny, a eksport plików (PNG 1500/3000 px i wektorowy PDF) jest zablokowany; subskrypcja usuwa znak wodny i odblokowuje eksport. Wyszukiwanie miast, podgląd mapy, kadrowanie, zmiana szablonów i dostosowywanie warstw pozostają bezpłatne — subskrypcja dotyczy tylko znaku wodnego podglądu i eksportu. Zarządza się nią przez Microsoft Store; aplikacja nie przechowuje własnych kont ani haseł.
 
 ## Często zadawane pytania
 

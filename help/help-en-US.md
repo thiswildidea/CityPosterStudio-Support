@@ -88,11 +88,13 @@ never the map itself.
 
 ## Subscription and watermark
 
-Exported posters carry a watermark until subscribed; subscribing removes it
-and unlocks every style. Browsing, previewing, framing and recolouring stay
-free — subscription affects export only. Subscriptions are managed through
-the Microsoft Store; the application stores no account or password of its
-own.
+Until you subscribe, the poster preview carries a tiled watermark and file
+export (PNG at 1500/3000 px and vector PDF) stays locked; subscribing removes
+the watermark and unlocks export. Searching cities, viewing the map, framing
+the range, switching templates and adjusting layers and colours stay free —
+the subscription affects the preview watermark and export only. Subscriptions
+are managed through the Microsoft Store; the application stores no account or
+password of its own.
 
 ## FAQ
 
